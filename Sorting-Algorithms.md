@@ -14,3 +14,6 @@ Learn how Merge Sort works in this [video tutorial](https://www.youtube.com/watc
 
 ## Quick Sort
 Learn how Quick Sort works in this [video tutorial](https://www.youtube.com/watch?v=Hoixgm4-P4M&ab_channel=MichaelSambol).
+
+## Exponential Search
+Learn how Quick Sort works in this [Link](https://www.geeksforgeeks.org/exponential-search/)
